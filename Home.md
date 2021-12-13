@@ -13,3 +13,6 @@
 - upstream에서 새로운 브랜치를 만듭니다.
 - 작업을 진행한 뒤 upstream/{본인 이니셜} 로 PR을 전송합니다.
 - merge가 완료된 branch는 삭제합니다.
+
+### 링크
+- [컨벤션](https://github.com/16-SulGore/Algorithm/wiki/컨벤션)
