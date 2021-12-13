@@ -16,3 +16,4 @@
 
 ### 링크
 - [컨벤션](https://github.com/16-SulGore/Algorithm/wiki/컨벤션)
+- [이슈 & PR 템플릿 생성법](https://cha-ji.tistory.com/entry/Github-이슈-PR-템플릿)
