@@ -20,3 +20,4 @@
 ### 링크
 - [컨벤션](https://github.com/16-SulGore/Algorithm/wiki/컨벤션)
 - [이슈 & PR 템플릿 생성법](https://cha-ji.tistory.com/entry/Github-이슈-PR-템플릿)
+- [개념 정리 notion](https://sulgore.notion.site/b27bb3cdd99b4613a4bd601b03f112ea)
